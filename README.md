@@ -2,9 +2,15 @@
 
 Unsafe-only Rust FFI bindings for the core upstream Bitshuffle API.
 
-This crate always builds Bitshuffle from the bundled `bitshuffle/` git submodule.
-It does not provide safe wrappers, and it intentionally does not build or expose
-Bitshuffle LZ4/ZSTD APIs.
+The crate builds Bitshuffle and LZ4 from the bundled `bitshuffle/` git submodule
+and exposes Bitshuffle's LZ4 compression and decompression functions.
+
+## Licensing
+
+The Rust bindings and Bitshuffle are licensed under MIT. The bundled LZ4
+library is licensed under BSD-2-Clause. Both licenses apply to the compiled
+library. Include [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES)
+with binary distributions.
 
 ## Submodule
 

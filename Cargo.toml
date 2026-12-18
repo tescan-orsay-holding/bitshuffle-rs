@@ -1,12 +1,24 @@
 [package]
 name = "bitshuffle-rs"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2024"
 build = "build.rs"
-license = "MIT"
+license = "MIT AND BSD-2-Clause"
+include = [
+    "/src/",
+    "/build.rs",
+    "/README.md",
+    "/LICENSE",
+    "/THIRD_PARTY_NOTICES",
+    "/bitshuffle/LICENSE",
+    "/bitshuffle/src/bitshuffle*.[ch]",
+    "/bitshuffle/src/iochain.[ch]",
+    "/bitshuffle/lz4/LICENSE",
+    "/bitshuffle/lz4/lz4.[ch]",
+]
 
 [lib]
 name = "bitshuffle_rs"
 
 [build-dependencies]
-cc = "1.11"
+cc = "1.15"
